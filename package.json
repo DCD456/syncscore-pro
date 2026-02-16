@@ -1,0 +1,19 @@
+{
+  "name": "syncscore-pro",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "dev:api": "pnpm --filter @syncscore/api run dev",
+    "dev:web": "pnpm --filter @syncscore/web run dev",
+    "build": "pnpm --filter @syncscore/shared run build && pnpm -r --parallel run build",
+    "build:shared": "pnpm --filter @syncscore/shared run build",
+    "test": "pnpm -r run test",
+    "test:api": "pnpm --filter @syncscore/api run test",
+    "lint": "pnpm -r run lint",
+    "clean": "pnpm -r run clean"
+  },
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=8"
+  }
+}
